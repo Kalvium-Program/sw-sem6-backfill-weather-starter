@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: rain_hourly
+        description: >
+          Hourly rain readings. Each batch is one complete New York date.
+          A correction re-sends the whole date as a new batch; the latest batch for a date is current.
